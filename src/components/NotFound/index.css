@@ -1,0 +1,23 @@
+.not-found-container {
+  min-height: 100vh;
+  background-color: #0f172a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 16px;
+  font-family: 'Bree Serif';
+}
+
+.not-found-heading {
+  font-size: 32px;
+  color: #ffffff;
+  margin: 0 0 12px 0;
+}
+
+.not-found-description {
+  font-size: 16px;
+  color: #ffffff;
+  margin: 0;
+}

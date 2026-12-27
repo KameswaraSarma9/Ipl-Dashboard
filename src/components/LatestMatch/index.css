@@ -1,0 +1,54 @@
+.latest-match-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #1e293b;
+  border-radius: 8px;
+  padding: 20px;
+  font-family: 'Bree Serif';
+  color: #ffffff;
+}
+
+.latest-competing-team {
+  font-size: 24px;
+  margin: 0 0 8px 0;
+}
+
+.latest-date,
+.latest-venue,
+.latest-result {
+  font-size: 14px;
+  margin: 0 0 6px 0;
+  color: #ffffff;
+}
+
+.latest-competing-logo {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin: 16px 0;
+}
+
+.latest-label {
+  font-size: 14px;
+  margin: 0 0 4px 0;
+}
+
+.latest-value {
+  font-size: 16px;
+  margin: 0 0 12px 0;
+}
+
+@media screen and (min-width: 768px) {
+  .latest-match-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .latest-match-left,
+  .latest-match-right {
+    width: 33%;
+  }
+}
